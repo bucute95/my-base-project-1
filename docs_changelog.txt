@@ -201,3 +201,4 @@ Tue Dec 29 09:54:48 UTC 2026: docs: refine installation steps
 Wed Dec 30 09:45:06 UTC 2026: docs: update API endpoints for Base network
 Thu Dec 31 09:46:20 UTC 2026: docs: fix typos in deployment guide
 Fri Jan  1 10:05:21 UTC 2027: docs: update API endpoints for Base network
+Sat Jan  2 09:30:00 UTC 2027: docs: update API endpoints for Base network
